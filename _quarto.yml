@@ -1,0 +1,22 @@
+project:
+  type: manuscript
+
+manuscript:
+  article: index.qmd
+
+format:
+  html:
+    comments:
+      hypothesis: true
+  docx:
+    reference-doc: template.docx
+  pdf: default
+
+execute:
+  freeze: true
+
+title: "Placenta percreta grossly invading the urinary bladder, a case report and a systematic review of literature"
+editor: visual
+bibliography: percreta.bib
+csl: vancouver.csl
+  
