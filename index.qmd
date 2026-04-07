@@ -1,4 +1,14 @@
+# Authors
+
 Authors: Mourad Alfaham^1^, Mohamed Essam-ELdin^1^, Menna Abd-Elhamid^1^, Dina Yahia^1^, Mohamed Hassouna^2^, Amgad Hamdy^3^, Ashraf Nabhan^1^, Percreta Management Team
+
+# Affiliation
+
+^1^ Faculty of Medicine, Ain Shams University, Cairo, Egypt.
+
+^2^ Faculty of Medicine, Galala University, Attaka, Suez, Egypt.
+
+^3^ Faculty of Medicine, MTI University, Cairo, Egypt. 01069663999
 
 Affiliations:
 
@@ -8,7 +18,7 @@ Affiliations:
 
 ^3^ Department of Anesthesia, Faculty of Medicine, Ain Shams University, Cairo, Egypt
 
-Corresponding author: Mourad Alfaham, Department of Obstetrics and Gynecology, Faculty of Medicine, Ain Shams University, Abbassia, 11566, Cairo, Egypt - Email: mourad.moustafa\@med.asu.edu.eg - ORCID: https://orcid.org/0009-0001-6408-7710
+\*Corresponding author: Mourad Alfaham, Department of Obstetrics and Gynecology, Faculty of Medicine, Ain Shams University, Abbassia, 11566, Cairo, Egypt - Email: mourad.moustafa\@med.asu.edu.eg - ORCID: https://orcid.org/0009-0001-6408-7710
 
 The Percreta Managment Team: Romany Alfy, Mohamed Arafa, Mahmoud El-Ansary, Rania Gamal, Salma Hussein, Noura Mohamed, Moataz-Bellah Mohamed, Nermin Mohamed, Mayar Ossama, Noha Sakna, Engy Samy, Yasmeen Taha, Mohamed Wahid, Wesam Zaher, Ahmed Zenhom
 
@@ -24,13 +34,11 @@ Case presentation: A 38-year-old woman, with prior three cesarean deliveries and
 
 Conclusions: A surgically competent multidisciplinary team possibly ensures a safe management of a placenta percreta complicated by significant bladder invasion and severe hematuria.
 
-# Keywords
-
-Placenta Percreta, Morbidly Adherent Placenta, Repeat Cesarean Section, Hysterectomy, Hematuria, Urologic Surgical Procedures
+**Keywords:** Placenta Percreta, Morbidly Adherent Placenta, Repeat Cesarean Section, Hysterectomy, Hematuria, Urologic Surgical Procedures
 
 {{< pagebreak >}}
 
-# Background
+# Introduction
 
 Placenta percreta represents a rare pregnancy complication where the placenta invades the uterine myometrium and occasionally adjacent organs, such as the bladder. The incidence of morbidly adherent placenta shows a surge of nearly 10 times over the last 50 years, as a consequence of the rising tide of repeat cesarean deliveries. The incidence might reach 2 per 1000 women. Placenta percreta is associated with significant morbidity. When placenta percreta invades the bladder, mortality rates may reach 9.5% and 24% for mother and baby, respectively. We report a case of placenta percreta with bladder invasion who presented with severe hematuria and diagnosed prenatally during the second trimester of pregnancy.
 
@@ -38,31 +46,71 @@ Placenta percreta represents a rare pregnancy complication where the placenta in
 
 This section should include a description of the patient’s relevant demographic details, medical history, symptoms and signs, treatment or intervention, outcomes and any other significant details.
 
-# Discussion and Conclusions
+# Discussion
 
 This should discuss the relevant existing literature and should state clearly the main conclusions, including an explanation of their relevance or importance to the field.
 
+# Conclusions
+
 # List of abbreviations
 
-If abbreviations are used in the text they should be defined in the text at first use, and a list of abbreviations should be provided.
+Klippel-Trenaunay syndrome (KTS)
+
+Kasabach Meritt Syndrome (KMS)
+
+Magnetic resonance imaging (MRI)
+
+Ultrasonography (US)
+
+Transvaginal ultrasound (TVUS)
+
+Intensive care unit (ICU)
+
+Low-molecular-weight heparin (LMWH)
+
+Lactate dehydrogenase (LDH)
+
+Blood Urea Nitrogen (BUN)
+
+Prothrombin time (PT)
+
+Partial Thromboplastin Time (PTT)
+
+Complete blood picture (CBC)
+
+Disseminated Intravascular Coagulation (DIC)
+
+Multidisciplinary team (MDT)
 
 # Declarations
 
-All manuscripts must contain the following sections under the heading 'Declarations':
+## Ethics approval and consent to participate
 
-Ethics approval and consent to participate
+Not applicable.
 
 ## Consent for publication
 
+A written consent for publication has been obtained from the patient.
+
 ## Availability of data and materials
+
+The data and materials supporting the conclusions of this article are available as a supplementary materials.
 
 ## Competing interests
 
+The authors declare that they have no competing interests.
+
 ## Funding
+
+This research received no specific grant from any funding agency in the public, commercial or not-for-profit sectors.
 
 ## Authors' contributions
 
+SIA, ME, AFN contributed to writing the first draft of the manuscript. All the authors revised the manuscript critically for important intellectual content. All authors approved the final version of the manuscript.
+
 ## Acknowledgements
+
+We sincerely thank the healthcare providers at Ain Shams University Hospital of Obstetrics and Gynecology for their dedication and commitment to patient care in the operating room. We deeply appreciate their contributions and the valuable role they play in ensuring high-quality surgical care.
 
 The Percreta Management Team: Romany Alfy, Mahmoud El-Ansary, Salma Hussein, Noura Mohamed, Moataz-Bellah Mohamed, Nermin Mohamed, Mayar Ossama, Engy Samy, Mohamed Wahid.
 
