@@ -54,10 +54,6 @@ This should discuss the relevant existing literature and should state clearly th
 
 # List of abbreviations
 
-Klippel-Trenaunay syndrome (KTS)
-
-Kasabach Meritt Syndrome (KMS)
-
 Magnetic resonance imaging (MRI)
 
 Ultrasonography (US)
@@ -65,20 +61,6 @@ Ultrasonography (US)
 Transvaginal ultrasound (TVUS)
 
 Intensive care unit (ICU)
-
-Low-molecular-weight heparin (LMWH)
-
-Lactate dehydrogenase (LDH)
-
-Blood Urea Nitrogen (BUN)
-
-Prothrombin time (PT)
-
-Partial Thromboplastin Time (PTT)
-
-Complete blood picture (CBC)
-
-Disseminated Intravascular Coagulation (DIC)
 
 Multidisciplinary team (MDT)
 
